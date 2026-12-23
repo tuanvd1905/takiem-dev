@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaKiem Dev - Unity Game Studio & Editor Tools</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] },
+                    colors: {
+                        dark: { 900: '#0b0f19', 800: '#111827', 700: '#1f2937' },
+                        primary: { 500: '#8b5cf6', 600: '#7c3aed' },
+    <style>
+        .hero-gradient { background: radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.15) 0%, rgba(11, 15, 25, 0) 70%); }
+        .card-glow:hover { box-shadow: 0 0 25px rgba(139, 92, 246, 0.2); border-color: rgba(139, 92, 246, 0.5); }
+    </style>
+</head>
+<body class="bg-dark-900 text-gray-100 font-sans antialiased">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark-900/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary-600 to-accent-cyan flex items-center justify-center shadow-lg shadow-primary-500/30">
+                    <i class="fa-solid fa-gamepad text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-wider text-white">TaKiem <span class="text-primary-500">Dev</span></span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#about" class="text-gray-300 hover:text-primary-400 transition-colors">About</a>
+                <a href="#tools" class="text-gray-300 hover:text-primary-400 transition-colors">Unity Tools</a>
+                <a href="#xianxia" class="text-gray-300 hover:text-primary-400 transition-colors">3D Xianxia</a>
+                <a href="#contact" class="text-gray-300 hover:text-primary-400 transition-colors">Contact</a>
+                <a href="#privacy" class="text-gray-300 hover:text-primary-400 transition-colors">Privacy Policy</a>
+            </nav>
+            <a href="#tools" class="hidden sm:inline-flex px-5 py-2.5 rounded-xl bg-primary-600 hover:bg-primary-500 text-white font-medium text-sm transition-all shadow-lg shadow-primary-600/25">Explore Tools</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+            <div class="flex items-center space-x-4">
+                <a href="https://tuanvd1905.github.io/takiem-dev/" target="_blank" class="hidden sm:inline-flex items-center space-x-1.5 px-4 py-2 rounded-xl bg-dark-800 hover:bg-dark-700 text-gray-200 border border-gray-700 font-medium text-xs transition-all">
+                    <i class="fa-solid fa-globe text-accent-cyan"></i>
+                    <span>Live Demo</span>
+                </a>
+                <a href="#tools" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-primary-600 hover:bg-primary-500 text-white font-medium text-sm transition-all shadow-lg shadow-primary-600/25">
+                    Explore Tools
+                </a>
+            </div>
+    <section class="relative pt-32 pb-20 md:pt-44 md:pb-32 hero-gradient overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-primary-500/10 border border-primary-500/20 text-primary-400 text-xs font-semibold uppercase tracking-wider mb-6">
+                <span class="w-2 h-2 rounded-full bg-primary-500 animate-pulse"></span>
+                <span>Unity Game Studio & Editor Tools</span>
+            </div>
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight max-w-4xl mx-auto leading-tight mb-8">
+                Crafting Powerful <span class="bg-gradient-to-r from-primary-400 via-accent-cyan to-accent-emerald bg-clip-text text-transparent">Unity Tools</span> & Xianxia Worlds
+            </h1>
+            <p class="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-10 font-light">
+                TaKiem Dev specializes in professional Unity Editor extensions, high-performance C# backend systems, and immersive 3D Xianxia (Tiên Hiệp) character assets.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#tools" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gradient-to-r from-primary-600 to-primary-500 hover:from-primary-500 hover:to-primary-600 text-white font-semibold transition-all shadow-xl shadow-primary-500/25 flex items-center justify-center space-x-2">
+                    <span>View Coming Tools</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+                <a href="#contact" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-dark-800 hover:bg-dark-700 text-gray-200 border border-gray-700 font-semibold transition-all flex items-center justify-center space-x-2">
+                    <i class="fa-solid fa-envelope text-primary-400"></i>
+                    <span>Get in Touch</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+                        accent: { cyan: '#06b6d4', emerald: '#10b981' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-gradient { background: radial-gradient(circle at 50% 20%, rgba(139, 92, 246, 0.15) 0%, rgba(11, 15, 25, 0) 70%); }
+        .card-glow:hover { box-shadow: 0 0 25px rgba(139, 92, 246, 0.2); border-color: rgba(139, 92, 246, 0.5); }
+    </style>
+</head>
+<body class="bg-dark-900 text-gray-100 font-sans antialiased">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-dark-900/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-primary-600 to-accent-cyan flex items-center justify-center shadow-lg shadow-primary-500/30">
+                    <i class="fa-solid fa-gamepad text-white text-xl"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-wider text-white">TaKiem <span class="text-primary-500">Dev</span></span>
+            </a>
+            <nav class="hidden md:flex items-center space-x-8 text-sm font-medium">
+                <a href="#about" class="text-gray-300 hover:text-primary-400 transition-colors">About</a>
+                <a href="#tools" class="text-gray-300 hover:text-primary-400 transition-colors">Unity Tools</a>
+                <a href="#xianxia" class="text-gray-300 hover:text-primary-400 transition-colors">3D Xianxia</a>
+                <a href="#contact" class="text-gray-300 hover:text-primary-400 transition-colors">Contact</a>
+                <a href="#privacy" class="text-gray-300 hover:text-primary-400 transition-colors">Privacy Policy</a>
+            </nav>
+            <a href="#tools" class="hidden sm:inline-flex px-5 py-2.5 rounded-xl bg-primary-600 hover:bg-primary-500 text-white font-medium text-sm transition-all shadow-lg shadow-primary-600/25">Explore Tools</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 bg-dark-800/50 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-6">
+                        Empowering Unity Developers with <span class="text-primary-400">Next-Gen Tools</span>
+                    </h2>
+                    <p class="text-gray-300 text-lg mb-6 leading-relaxed">
+                        At <strong class="text-white font-semibold">TaKiem Dev</strong>, we combine deep passion for game development with rigorous software engineering. Our mission is to eliminate repetitive workflow bottlenecks in Unity and deliver breathtaking Eastern fantasy (Tiên Hiệp) experiences.
+                    </p>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-primary-500 mt-1.5"></i>
+                            <span><strong>Custom Editor Extensions:</strong> Streamlining scene building, asset management, and inspectors.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-primary-500 mt-1.5"></i>
+                            <span><strong>Modular Architecture:</strong> Robust C# systems designed for scalability and high performance.</span>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <i class="fa-solid fa-circle-check text-primary-500 mt-1.5"></i>
+                            <span><strong>Xianxia Art & Characters:</strong> Highly optimized 3D models with mystical aesthetics and fluid rigging.</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="relative">
+                    <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-primary-600 to-accent-cyan opacity-30 blur-lg"></div>
+                    <div class="relative bg-dark-800 border border-gray-700 rounded-2xl p-8 shadow-2xl">
+                        <div class="flex items-center space-x-4 mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-primary-500/20 border border-primary-500/30 flex items-center justify-center text-primary-400">
+                                <i class="fa-solid fa-code text-2xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Clean Code & Performance</h3>
+                                <p class="text-sm text-gray-400">Engineered strictly for production readiness</p>
+                            </div>
+                        </div>
+                        <p class="text-gray-300 text-sm leading-relaxed mb-6">
+                            Every tool and asset we publish undergoes rigorous testing across multiple Unity versions (Unity 2022 LTS & Unity 6) to ensure seamless integration into your pipelines without overhead.
+                        </p>
+                        <div class="flex items-center space-x-4 text-xs text-gray-400 border-t border-gray-700 pt-4">
+                            <span><i class="fa-solid fa-shield-halved text-accent-emerald mr-1.5"></i> Asset Store Ready</span>
+                            <span><i class="fa-solid fa-bolt text-accent-cyan mr-1.5"></i> Zero Garbage Collection</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coming Soon Tools Section -->
+    <section id="tools" class="py-24 bg-dark-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Coming Soon to <span class="text-primary-400">Unity Asset Store</span></h2>
+                <p class="text-gray-400">Upcoming powerful productivity tools designed to supercharge your Unity workflow.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Tool 1: AutoTextureMapper -->
+                <div class="bg-dark-800/80 border border-gray-800 rounded-2xl p-8 card-glow transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 bg-primary-500/10 border border-primary-500/30 text-primary-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">
+                        Coming Soon
+                    </div>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-primary-600 to-primary-800 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-primary-600/20">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">AutoTextureMapper</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed">
+                            An intelligent Unity Editor extension that automatically maps textures (Albedo, Normal, Metallic, Roughness, AO) to materials based on configurable naming conventions. Saves countless hours in large 3D asset pipelines.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 rounded-lg bg-dark-700 text-gray-300 text-xs font-medium">Editor Extension</span>
+                            <span class="px-3 py-1 rounded-lg bg-dark-700 text-gray-300 text-xs font-medium">Workflow Automation</span>
+                            <span class="px-3 py-1 rounded-lg bg-dark-700 text-gray-300 text-xs font-medium">Unity 2022+</span>
+                        </div>
+                    </div>
+                    <div class="border-t border-gray-700/60 pt-4 flex items-center justify-between text-sm text-gray-400">
+                        <span>Expected Q2 2026</span>
+                        <span class="text-primary-400 font-medium hover:underline flex items-center space-x-1 cursor-pointer" onclick="alert('Thank you for your interest! AutoTextureMapper will be available soon on the Unity Asset Store.')">
+                            <span>Notify Me</span>
+                            <i class="fa-solid fa-bell text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Tool 2: ModularSkillVFXSystem -->
+                <div class="bg-dark-800/80 border border-gray-800 rounded-2xl p-8 card-glow transition-all duration-300 relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute top-4 right-4 bg-accent-cyan/10 border border-accent-cyan/30 text-accent-cyan text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">
+                        Coming Soon
+                    </div>
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-gradient-to-br from-accent-cyan to-blue-700 flex items-center justify-center text-white text-2xl mb-6 shadow-lg shadow-cyan-500/20">
+                            <i class="fa-solid fa-bolt-lightning"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-white mb-3">ModularSkillVFXSystem</h3>
+                        <p class="text-gray-300 mb-6 leading-relaxed">
+                            A highly flexible, data-driven skill and visual effects (VFX) framework tailored for RPG and Xianxia games. Easily combine spell casting, projectile trajectories, impact effects, and camera shakes with zero boilerplate code.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 rounded-lg bg-dark-700 text-gray-300 text-xs font-medium">Combat System</span>
+                            <span class="px-3 py-1 rounded-lg bg-dark-700 text-gray-300 text-xs font-medium">VFX Framework</span>
+                            <span class="px-3 py-1 rounded-lg bg-dark-700 text-gray-300 text-xs font-medium">URP & HDRP</span>
+                        </div>
+                    </div>
+                    <div class="border-t border-gray-700/60 pt-4 flex items-center justify-between text-sm text-gray-400">
+                        <span>Expected Q3 2026</span>
+                        <span class="text-accent-cyan font-medium hover:underline flex items-center space-x-1 cursor-pointer" onclick="alert('Thank you for your interest! ModularSkillVFXSystem will be available soon on the Unity Asset Store.')">
+                            <span>Notify Me</span>
+                            <i class="fa-solid fa-bell text-xs"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 3D Xianxia Section -->
+    <section id="xianxia" class="py-24 bg-dark-800/50 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-accent-emerald/10 border border-accent-emerald/20 text-accent-emerald text-xs font-semibold uppercase tracking-wider mb-6">
+                <span>Eastern Fantasy Aesthetic</span>
+            </div>
+            <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight mb-6">
+                3D Xianxia <span class="text-accent-emerald">(Tiên Hiệp)</span> Characters & Worlds
+            </h2>
+            <p class="text-gray-400 max-w-3xl mx-auto text-lg mb-12">
+                Immerse your players in legendary cultivation worlds. Our 3D character models feature traditional flowing robes, intricately detailed mystical swords, optimized polygon counts, and PBR shaders compatible with mobile and PC platforms.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+                <div class="bg-dark-900 border border-gray-800 rounded-xl p-6 text-center">
+                    <div class="w-12 h-12 rounded-full bg-accent-emerald/20 text-accent-emerald flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fa-solid fa-person-hiking"></i>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">Optimized Rigging</h3>
+                    <p class="text-sm text-gray-400">Humanoid rig ready for standard animations and motion capture.</p>
+                </div>
+                <div class="bg-dark-900 border border-gray-800 rounded-xl p-6 text-center">
+                    <div class="w-12 h-12 rounded-full bg-primary-500/20 text-primary-400 flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">Stylized PBR Textures</h3>
+                    <p class="text-sm text-gray-400">Hand-painted details combined with realistic material properties.</p>
+                </div>
+                <div class="bg-dark-900 border border-gray-800 rounded-xl p-6 text-center">
+                    <div class="w-12 h-12 rounded-full bg-accent-cyan/20 text-accent-cyan flex items-center justify-center mx-auto mb-4 text-xl">
+                        <i class="fa-solid fa-feather"></i>
+                    </div>
+                    <h3 class="font-bold text-white mb-2">Flow Physics</h3>
+                    <p class="text-sm text-gray-400">Cloth and hair simulation friendly bone structures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 bg-dark-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-4">Get in Touch & Support</h2>
+            <p class="text-gray-400 mb-10">Have questions about our tools, custom Unity development, or support requests? Reach out directly via email.</p>
+            
+            <div class="inline-flex flex-col sm:flex-row items-center gap-6 bg-dark-800 border border-gray-700/80 p-8 rounded-2xl shadow-xl">
+                <div class="w-16 h-16 rounded-2xl bg-primary-500/20 border border-primary-500/30 flex items-center justify-center text-primary-400 text-2xl">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="text-left">
+                    <div class="text-sm text-gray-400 uppercase tracking-wider font-semibold mb-1">Direct Email Support</div>
+                    <a href="mailto:tuanvd1905@gmail.com" class="text-xl sm:text-2xl font-bold text-white hover:text-primary-400 transition-colors">
+                        tuanvd1905@gmail.com
+                    </a>
+                    <p class="text-xs text-gray-400 mt-1">We typically respond within 24 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Policy Section -->
+    <section id="privacy" class="py-20 bg-dark-800/40 border-t border-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-dark-900 border border-gray-800 rounded-2xl p-8 sm:p-12">
+                <div class="flex items-center space-x-3 mb-6">
+                    <i class="fa-solid fa-shield-cat text-primary-500 text-2xl"></i>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white">Privacy Policy</h2>
+                </div>
+                <p class="text-xs text-gray-400 mb-8">Last updated: December 23, 2026</p>
+
+                <div class="space-y-6 text-gray-300 text-sm leading-relaxed">
+                    <div>
+                        <h3 class="text-white font-semibold text-base mb-2">1. Introduction</h3>
+                        <p>
+                            TaKiem Dev ("we", "our", or "us") respects your privacy. This Privacy Policy applies to all mobile games, applications, and Unity Editor tools developed and published by TaKiem Dev (including items distributed via the Unity Asset Store and Google Play Store).
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-white font-semibold text-base mb-2">2. Information Collection and Use</h3>
+                        <p class="mb-2">
+                            <strong>Unity Editor Tools & Assets:</strong> Our tools run locally inside the Unity Editor. We do not collect, store, or transmit any personal data or project source files from your Unity projects.
+                        </p>
+                        <p>
+                            <strong>Mobile Games & Apps:</strong> For our mobile applications published on Google Play, we do not collect personal identifiable information (PII) unless explicitly provided by the user (e.g., support emails). Standard aggregated analytics or crash reporting (such as Unity Analytics or Google Play Services) may be used solely to improve game stability and performance.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-white font-semibold text-base mb-2">3. Third-Party Services</h3>
+                        <p>
+                            Our products may integrate standard SDKs (e.g., Unity, Google Play Games Services) which adhere to their respective privacy standards. We do not sell or share user data with third-party marketers.
+                        </p>
+                    </div>
+
+                    <div>
+    <!-- Footer -->
+    <footer class="bg-dark-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-primary-600 to-accent-cyan flex items-center justify-center text-white text-sm">
+                    <i class="fa-solid fa-gamepad"></i>
+                </div>
+                <span class="text-lg font-bold text-white">TaKiem Dev</span>
+            </div>
+            <p class="text-xs text-gray-500 text-center sm:text-left">
+                &copy; 2026 TaKiem Dev. All rights reserved. Unity is a trademark of Unity Technologies.
+            </p>
+            <div class="flex items-center space-x-6 text-gray-400 text-sm">
+                <a href="https://tuanvd1905.github.io/takiem-dev/" target="_blank" class="hover:text-primary-400 transition-colors flex items-center space-x-1.5">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>Website</span>
+                </a>
+                <a href="https://github.com/tuanvd1905/takiem-dev.git" target="_blank" class="hover:text-primary-400 transition-colors flex items-center space-x-1.5">
+                    <i class="fa-brands fa-github"></i>
+                    <span>Repository</span>
+                </a>
+                <a href="mailto:tuanvd1905@gmail.com" class="hover:text-primary-400 transition-colors" title="Email Support"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+                        <h3 class="text-white font-semibold text-base mb-2">4. Children's Privacy</h3>
+                        <p>
+                            Our products do not knowingly collect personal information from children under the age of 13. If you believe any information has been inadvertently collected, please contact us immediately.
+                        </p>
+                    </div>
+
+                    <div>
+                        <h3 class="text-white font-semibold text-base mb-2">5. Contact Us</h3>
+                        <p>
+                            If you have any questions or concerns regarding this Privacy Policy or our data practices, please contact us at:
+                            <br>
+                            <a href="mailto:tuanvd1905@gmail.com" class="text-primary-400 font-semibold hover:underline">tuanvd1905@gmail.com</a>
+                        </p>
+                    </div>
+                </div>
+    <!-- Footer -->
+    <footer class="bg-dark-900 border-t border-gray-800 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-primary-600 to-accent-cyan flex items-center justify-center text-white text-sm">
+                    <i class="fa-solid fa-gamepad"></i>
+                </div>
+                <span class="text-lg font-bold text-white">TaKiem Dev</span>
+            </div>
+            <p class="text-xs text-gray-500 text-center sm:text-left">
+                &copy; 2026 TaKiem Dev. All rights reserved. Unity is a trademark of Unity Technologies.
+            </p>
+            <div class="flex items-center space-x-6 text-gray-400 text-sm">
+                <a href="https://tuanvd1905.github.io/takiem-dev/" target="_blank" class="hover:text-primary-400 transition-colors flex items-center space-x-1.5">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>Website</span>
+                </a>
+                <a href="https://github.com/tuanvd1905/takiem-dev.git" target="_blank" class="hover:text-primary-400 transition-colors flex items-center space-x-1.5">
+                    <i class="fa-brands fa-github"></i>
+                    <span>Repository</span>
+                </a>
+                <a href="mailto:tuanvd1905@gmail.com" class="hover:text-primary-400 transition-colors"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+            </div>
+        </div>
+    </section>
+
+
+
+</body>
+</html>
